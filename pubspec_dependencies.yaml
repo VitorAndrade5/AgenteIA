@@ -1,0 +1,6 @@
+# Adicione ao pubspec.yaml do projeto (flutter create campusnav):
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2        # usado pelo ApiClient (Singleton)
+  provider: ^6.1.2    # state management (próximas sprints)
